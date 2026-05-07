@@ -1,3 +1,5 @@
+<img src="https://cocitizen.com/assets/cocitizen-logo.png" alt="CoCitizen" width="80">
+
 # CoCitizen
 
 A volunteer home for open-source civic-tech tools we use, love, and refuse to let gather dust in obscure corners of GitHub.
